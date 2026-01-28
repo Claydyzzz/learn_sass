@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Практика SCSS</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+    <header class="top">
+        <div class="wrap">
+            <h1 class="top__title">SCSS (SASS) — практика на одной странице</h1>
+            <p class="top__subtitle">
+                Каждая секция — маленькая задача + результат на экране</p>
+        </div>
+    </header>
+    <main class="wrap">
+        <section class="block" id="scss-in-css">
+            <h2 class="block__title">0) SCSS превращается в CSS</h2>
+            <p class="block__desc">Здесь мы пишем обычные стили — они одинаково работают в CSS и в SCSS. Разница только в том, что SCSS потом компилируется в CSS.</p>
+
+            <div class="demo">
+                <div class="demo__card">
+                    <h3 class="demo__title">Карточка</h3>
+                    <p class="demo__text">Если это красиво оформилось — CSS подключился ✅</p>
+                    <button class="btn">Кнопка</button>
+                </div>
+                <div class="task">
+                    <p class="task__title">Мини-задача:/p>
+                </div>
+                        
+                
+                <ol>
+                   <li>Открой <b>scss/style.scss</b> и поменяй padding у кнопки.</li> 
+                   <li>Сохрани файл и убедись, что <b>css/style.css</b> обновился автоматически.</li>
+                </ol>
+            </div>
+            </div>
+        </section>
+    </main>
+    <footer class="bottom">
+        <div class="wrap">
+            <p class="bottom__text">Дальше: 1) Переменные → 2) Вложенность → 3) Миксины → 4) Мини-рефакторинг</p>
+        </div>
+    </footer>
+</body>
+</html>
